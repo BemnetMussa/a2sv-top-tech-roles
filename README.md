@@ -2,9 +2,9 @@
 
 Software internships and new-grad jobs at the six companies where A2SV students have received the most offers. The page is rebuilt every day.
 
-**22 Dec 2026, 12:42 EAT**
+**23 Dec 2026, 12:23 EAT**
 
-**23** new grad · **54** internships · **19** outside the US
+**24** new grad · **53** internships · **18** outside the US
 
 [Outside the US](#open-outside-the-us) · [New grad](#new-grad) · [Internships](#internships) · [No listing](#no-listing-this-week) · [How this list is made](#how-this-list-is-made)
 
@@ -17,136 +17,135 @@ The shorter list. Same jobs also appear under New grad or Internships.
 
 | Track | Company | Role | Where | Posted |
 |---|---|---|---|---|
-| New grad | Amazon | [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10590147/apply) | London, UK | 55d |
-| Intern | Amazon | [2027 Software Dev Engineer Intern - Edinburgh](https://www.amazon.jobs/jobs/10626930/apply) | Edinburgh, UK | 10d |
-| Intern | Amazon | [2027 Software Dev Engineer Intern - Embedded Systems - UK](https://www.amazon.jobs/jobs/10588998/apply) | London, UK | 56d |
-| Intern | Amazon | [2027 Software Dev Engineer Intern - Machine Learning - UK](https://www.amazon.jobs/jobs/10588762/apply) | London, UK | 56d |
-| Intern | Amazon | [Software Developer Intern](https://amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom) | London, UK · +3 | 66d |
-| New grad | Databricks | [Software Engineer - New Grad - 2027 Start - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002) | London, UK | 49d |
-| Intern | Databricks | [Software Engineering Intern - 2027 Start - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) | London, UK | 80d |
-| New grad | Palantir | [Software Engineer - New Grad - Query Engines](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa/apply) | London, UK | 62d |
-| Intern | Palantir | [Software Engineer - Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply) | London, UK | 46d |
-| Intern | Palantir | [Software Engineer - Internship - Query Engines](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963/apply) | London, UK | 62d |
-| New grad | Amazon | [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10593539/apply) | Berlin, Germany | 60d |
-| Intern | Amazon | [Software Dev Engineer Internship - Amazon Linux](https://www.amazon.jobs/jobs/10631868/apply) | Dresden, Germany | 6d |
-| Intern | Amazon | [Software Dev Engineer Internship - Database - DBS Redshift](https://www.amazon.jobs/jobs/10631867/apply) | Berlin, Germany | 6d |
-| Intern | Amazon | [2027 Software Dev Engineer Internship - AWS EC2](https://www.amazon.jobs/jobs/10615428/apply) | Berlin, Germany | 25d |
-| New grad | Amazon | [Software Development Engineer - 2027 - AUTA](https://www.amazon.jobs/jobs/10576783/apply) | Dublin, Ireland | 75d |
-| New grad | Amazon | [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10629211/apply) | Gdańsk, Poland | 39d |
-| Intern | Amazon | [2027 Software Dev Engineer Intern - Poland](https://www.amazon.jobs/jobs/10555873/apply) | Gdańsk, Poland | 90d |
-| New grad | Palantir | [Forward Deployed Software Engineer - New Grad - Commercial](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) | Warsaw, Poland | 2d |
-| Intern | Amazon | [2027 Software Dev Engineer Intern - Netherlands](https://www.amazon.jobs/jobs/10568017/apply) | Amsterdam, Netherlands | 80d |
+| New grad | Amazon | [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10590147/apply) | London, UK | 56d |
+| Intern | Amazon | [2027 Software Dev Engineer Intern - Edinburgh](https://www.amazon.jobs/jobs/10626930/apply) | Edinburgh, UK | 11d |
+| Intern | Amazon | [2027 Software Dev Engineer Intern - Embedded Systems - UK](https://www.amazon.jobs/jobs/10588998/apply) | London, UK | 57d |
+| Intern | Amazon | [2027 Software Dev Engineer Intern - Machine Learning - UK](https://www.amazon.jobs/jobs/10588762/apply) | London, UK | 57d |
+| Intern | Amazon | [Software Developer Intern](https://amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom) | London, UK · +3 | 67d |
+| New grad | Databricks | [Software Engineer - New Grad - 2027 Start - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002) | London, UK | 50d |
+| Intern | Databricks | [Software Engineering Intern - 2027 Start - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) | London, UK | 81d |
+| New grad | Palantir | [Software Engineer - New Grad - Query Engines](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa/apply) | London, UK | 63d |
+| Intern | Palantir | [Software Engineer - Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply) | London, UK | 47d |
+| Intern | Palantir | [Software Engineer - Internship - Query Engines](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963/apply) | London, UK | 63d |
+| New grad | Amazon | [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10593539/apply) | Berlin, Germany | 61d |
+| Intern | Amazon | [Software Dev Engineer Internship - Amazon Linux](https://www.amazon.jobs/jobs/10631868/apply) | Dresden, Germany | 7d |
+| Intern | Amazon | [Software Dev Engineer Internship - Database - DBS Redshift](https://www.amazon.jobs/jobs/10631867/apply) | Berlin, Germany | 7d |
+| Intern | Amazon | [2027 Software Dev Engineer Internship - AWS EC2](https://www.amazon.jobs/jobs/10615428/apply) | Berlin, Germany | 26d |
+| New grad | Amazon | [Software Development Engineer - 2027 - AUTA](https://www.amazon.jobs/jobs/10576783/apply) | Dublin, Ireland | 76d |
+| New grad | Amazon | [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10629211/apply) | Gdańsk, Poland | 40d |
+| New grad | Palantir | [Forward Deployed Software Engineer - New Grad - Commercial](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) | Warsaw, Poland | 3d |
+| Intern | Amazon | [2027 Software Dev Engineer Intern - Netherlands](https://www.amazon.jobs/jobs/10568017/apply) | Amsterdam, Netherlands | 81d |
 
 ## New grad
 
-### Amazon · 18
+### Amazon · 19
 
 | Role | Where | Posted |
 |---|---|---|
-| [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10590147/apply) | London, UK | 55d |
-| [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10593539/apply) | Berlin, Germany | 60d |
-| [Software Development Engineer - 2027 - AUTA](https://www.amazon.jobs/jobs/10576783/apply) | Dublin, Ireland | 75d |
-| [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10629211/apply) | Gdańsk, Poland | 39d |
-| [Software Engineer I - Product Engineering - Discovery & Recommendations](https://www.amazon.jobs/jobs/10633738/apply) | San Francisco, CA | 2d |
-| [Software Development Engineer New Grad - Product Knowledge Store](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) | Seattle, WA | 3d |
-| [Software Development Engineer - Robotics Manipulation and Automation - 2027](https://www.amazon.jobs/jobs/10625889/apply) | North Reading, MA | 11d |
-| [Forward Deployed Engineer - AWS SDE Early Career - US 2027](https://www.amazon.jobs/jobs/10624863/apply) | Boston, MA · +3 | 13d |
-| [Forward Deployed Engineer - AWS SDE Early Career - US Gov Cleared 2027](https://www.amazon.jobs/jobs/10624864/apply) | Seattle, WA · +1 | 13d |
-| [Software Engineer I](https://www.amazon.jobs/jobs/10608848/apply) | San Francisco, CA | 32d |
-| [Software Development Engineer - ROBOTICS - 2027](https://www.amazon.jobs/jobs/10607764/apply) | Austin, TX | 33d |
-| [Software Engineer I - Commerce](https://www.amazon.jobs/jobs/10607758/apply) | Seattle, WA | 33d |
-| [Software Engineer I - Payments](https://www.amazon.jobs/jobs/10605073/apply) | San Francisco, CA | 37d |
-| [Software Development Engineer Early Career - Amazon Dedicated Cloud](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc) | Seattle, WA · +4 | 41d |
-| [Software Development Engineer – Early Career](https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us) | Redmond, WA | 46d |
-| [Software Development Engineer 1 Early Career - Annapurna Labs](https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) | Seattle, WA · +3 | 60d |
-| [Software Engineer – Early Career](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us) | Madison, WI · +8 | 63d |
-| [Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC](https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc) | Seattle, WA · +4 | 81d |
+| [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10590147/apply) | London, UK | 56d |
+| [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10593539/apply) | Berlin, Germany | 61d |
+| [Software Development Engineer - 2027 - AUTA](https://www.amazon.jobs/jobs/10576783/apply) | Dublin, Ireland | 76d |
+| [Software Development Engineer - 2027](https://www.amazon.jobs/jobs/10629211/apply) | Gdańsk, Poland | 40d |
+| [Software Engineer Early Career - AWS Data Services](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) | Boston, MA · +4 | today |
+| [Software Engineer I - Product Engineering - Discovery & Recommendations](https://www.amazon.jobs/jobs/10633738/apply) | San Francisco, CA | 3d |
+| [Software Development Engineer New Grad - Product Knowledge Store](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) | Seattle, WA | 4d |
+| [Software Development Engineer - Robotics Manipulation and Automation - 2027](https://www.amazon.jobs/jobs/10625889/apply) | North Reading, MA | 12d |
+| [Forward Deployed Engineer - AWS SDE Early Career - US 2027](https://www.amazon.jobs/jobs/10624863/apply) | Boston, MA · +3 | 14d |
+| [Forward Deployed Engineer - AWS SDE Early Career - US Gov Cleared 2027](https://www.amazon.jobs/jobs/10624864/apply) | Seattle, WA · +1 | 14d |
+| [Software Engineer I](https://www.amazon.jobs/jobs/10608848/apply) | San Francisco, CA | 33d |
+| [Software Development Engineer - ROBOTICS - 2027](https://www.amazon.jobs/jobs/10607764/apply) | Austin, TX | 34d |
+| [Software Engineer I - Commerce](https://www.amazon.jobs/jobs/10607758/apply) | Seattle, WA | 34d |
+| [Software Engineer I - Payments](https://www.amazon.jobs/jobs/10605073/apply) | San Francisco, CA | 38d |
+| [Software Development Engineer Early Career - Amazon Dedicated Cloud](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc) | Seattle, WA · +4 | 42d |
+| [Software Development Engineer – Early Career](https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us) | Redmond, WA | 47d |
+| [Software Development Engineer 1 Early Career - Annapurna Labs](https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) | Seattle, WA · +3 | 61d |
+| [Software Engineer – Early Career](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us) | Madison, WI · +8 | 64d |
+| [Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC](https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc) | Seattle, WA · +4 | 82d |
 
 ### Databricks · 1
 
 | Role | Where | Posted |
 |---|---|---|
-| [Software Engineer - New Grad - 2027 Start - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002) | London, UK | 49d |
+| [Software Engineer - New Grad - 2027 Start - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002) | London, UK | 50d |
 
 ### Palantir · 4
 
 | Role | Where | Posted |
 |---|---|---|
-| [Software Engineer - New Grad - Query Engines](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa/apply) | London, UK | 62d |
-| [Forward Deployed Software Engineer - New Grad - Commercial](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) | Warsaw, Poland | 2d |
-| [Forward Deployed Software Engineer - New Grad - Warp Speed](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7/apply) | New York City, NY | 59d |
-| [Software Engineer - New Grad - Query Engines](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply) | New York City, NY | 62d |
+| [Software Engineer - New Grad - Query Engines](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa/apply) | London, UK | 63d |
+| [Forward Deployed Software Engineer - New Grad - Commercial](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) | Warsaw, Poland | 3d |
+| [Forward Deployed Software Engineer - New Grad - Warp Speed](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7/apply) | New York City, NY | 60d |
+| [Software Engineer - New Grad - Query Engines](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply) | New York City, NY | 63d |
 
 ## Internships
 
-### Amazon · 44
+### Amazon · 43
 
 | Role | Where | Posted |
 |---|---|---|
-| [2027 Software Dev Engineer Intern - Edinburgh](https://www.amazon.jobs/jobs/10626930/apply) | Edinburgh, UK | 10d |
-| [2027 Software Dev Engineer Intern - Embedded Systems - UK](https://www.amazon.jobs/jobs/10588998/apply) | London, UK | 56d |
-| [2027 Software Dev Engineer Intern - Machine Learning - UK](https://www.amazon.jobs/jobs/10588762/apply) | London, UK | 56d |
-| [Software Developer Intern](https://amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom) | London, UK · +3 | 66d |
-| [Software Dev Engineer Internship - Amazon Linux](https://www.amazon.jobs/jobs/10631868/apply) | Dresden, Germany | 6d |
-| [Software Dev Engineer Internship - Database - DBS Redshift](https://www.amazon.jobs/jobs/10631867/apply) | Berlin, Germany | 6d |
-| [2027 Software Dev Engineer Internship - AWS EC2](https://www.amazon.jobs/jobs/10615428/apply) | Berlin, Germany | 25d |
-| [2027 Software Dev Engineer Intern - Poland](https://www.amazon.jobs/jobs/10555873/apply) | Gdańsk, Poland | 90d |
-| [2027 Software Dev Engineer Intern - Netherlands](https://www.amazon.jobs/jobs/10568017/apply) | Amsterdam, Netherlands | 80d |
-| [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) | Tempe, AZ | 3d |
-| [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) | San Luis Obispo, CA | 3d |
-| [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) | San Diego, CA | 3d |
-| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) | Sunnyvale, CA | 3d |
-| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) | Seattle, WA · +1 | 3d |
-| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) | Austin, TX | 3d |
-| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program) | NYC | 3d |
-| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program) | Santa Cruz, CA | 3d |
-| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program) | Arlington County, Arlington, VA · +1 | 3d |
-| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) | Portland, OR | 3d |
-| [Junior Software Development Engineer Intern - Junior Developer Program](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) | Detroit, MI | 3d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622148/apply) | San Francisco, CA | 16d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622146/apply) | San Francisco, CA | 16d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622150/apply) | San Francisco, CA | 16d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622149/apply) | San Francisco, CA | 16d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622151/apply) | San Francisco, CA | 16d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622152/apply) | San Francisco, CA | 16d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622155/apply) | San Francisco, CA | 16d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622153/apply) | San Francisco, CA | 16d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621263/apply) | San Francisco, CA | 17d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621262/apply) | San Francisco, CA | 17d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621266/apply) | San Francisco, CA | 17d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621267/apply) | San Francisco, CA | 17d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621264/apply) | San Francisco, CA | 17d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621265/apply) | San Francisco, CA | 17d |
-| [Software Engineering Intern](https://www.amazon.jobs/jobs/10619681/apply) | San Francisco, CA | 18d |
-| [Software Developer Engineer Intern](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) | San Jose, CA | 21d |
+| [2027 Software Dev Engineer Intern - Edinburgh](https://www.amazon.jobs/jobs/10626930/apply) | Edinburgh, UK | 11d |
+| [2027 Software Dev Engineer Intern - Embedded Systems - UK](https://www.amazon.jobs/jobs/10588998/apply) | London, UK | 57d |
+| [2027 Software Dev Engineer Intern - Machine Learning - UK](https://www.amazon.jobs/jobs/10588762/apply) | London, UK | 57d |
+| [Software Developer Intern](https://amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom) | London, UK · +3 | 67d |
+| [Software Dev Engineer Internship - Amazon Linux](https://www.amazon.jobs/jobs/10631868/apply) | Dresden, Germany | 7d |
+| [Software Dev Engineer Internship - Database - DBS Redshift](https://www.amazon.jobs/jobs/10631867/apply) | Berlin, Germany | 7d |
+| [2027 Software Dev Engineer Internship - AWS EC2](https://www.amazon.jobs/jobs/10615428/apply) | Berlin, Germany | 26d |
+| [2027 Software Dev Engineer Intern - Netherlands](https://www.amazon.jobs/jobs/10568017/apply) | Amsterdam, Netherlands | 81d |
+| [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) | Tempe, AZ | 4d |
+| [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) | San Luis Obispo, CA | 4d |
+| [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) | San Diego, CA | 4d |
+| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) | Sunnyvale, CA | 4d |
+| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) | Seattle, WA · +1 | 4d |
+| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) | Austin, TX | 4d |
+| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program) | NYC | 4d |
+| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program) | Santa Cruz, CA | 4d |
+| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program) | Arlington County, Arlington, VA · +1 | 4d |
+| [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) | Portland, OR | 4d |
+| [Junior Software Development Engineer Intern - Junior Developer Program](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) | Detroit, MI | 4d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622148/apply) | San Francisco, CA | 17d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622146/apply) | San Francisco, CA | 17d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622150/apply) | San Francisco, CA | 17d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622149/apply) | San Francisco, CA | 17d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622151/apply) | San Francisco, CA | 17d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622152/apply) | San Francisco, CA | 17d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622155/apply) | San Francisco, CA | 17d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10622153/apply) | San Francisco, CA | 17d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621263/apply) | San Francisco, CA | 18d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621262/apply) | San Francisco, CA | 18d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621266/apply) | San Francisco, CA | 18d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621267/apply) | San Francisco, CA | 18d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621264/apply) | San Francisco, CA | 18d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10621265/apply) | San Francisco, CA | 18d |
+| [Software Engineering Intern](https://www.amazon.jobs/jobs/10619681/apply) | San Francisco, CA | 19d |
+| [Software Developer Engineer Intern](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) | San Jose, CA | 22d |
 | [Front-End Engineer Internship - 2027 - US](https://www.amazon.jobs/jobs/10609992/apply) | Seattle, WA · +2 | 46d |
-| [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10593872/software-development-engineer) | Cupertino, CA | 52d |
-| [Software Development Engineer Intern - Amazon Leo - Summer 2027 - USA](https://www.amazon.jobs/jobs/10587999/apply) | Redmond, WA | 59d |
+| [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10593872/software-development-engineer) | Cupertino, CA | 53d |
+| [Software Development Engineer Intern - Amazon Leo - Summer 2027 - USA](https://www.amazon.jobs/jobs/10587999/apply) | Redmond, WA | 60d |
 | [Software Development Engineer Intern - Machine Learning/Automated Reasoning- Summer 2027](https://www.amazon.jobs/jobs/10593521/apply) | Boston, MA · +8 | 68d |
-| [Software Development Engineer - Embedded Systems Intern - Amazon Leo - Summer 2027 - USA](https://www.amazon.jobs/jobs/10571374/apply) | Redmond, WA | 76d |
-| [Software Development Engineer Intern - AWS Database - 2027 - US](https://www.amazon.jobs/jobs/10565667/apply) | Seattle, WA | 82d |
-| [Software Development Engineer Intern - Embedded Systems - Summer 2027 - USA](https://www.amazon.jobs/jobs/10567914/apply) | Seattle, WA | 83d |
-| [Software Development Engineer Intern - Summer 2027 - USA - Amazon Dedicated Cloud - ADC](https://www.amazon.jobs/jobs/10559746/apply) | Seattle, WA · +3 | 87d |
+| [Software Development Engineer - Embedded Systems Intern - Amazon Leo - Summer 2027 - USA](https://www.amazon.jobs/jobs/10571374/apply) | Redmond, WA | 77d |
+| [Software Development Engineer Intern - AWS Database - 2027 - US](https://www.amazon.jobs/jobs/10565667/apply) | Seattle, WA | 83d |
+| [Software Development Engineer Intern - Embedded Systems - Summer 2027 - USA](https://www.amazon.jobs/jobs/10567914/apply) | Seattle, WA | 84d |
+| [Software Development Engineer Intern - Summer 2027 - USA - Amazon Dedicated Cloud - ADC](https://www.amazon.jobs/jobs/10559746/apply) | Seattle, WA · +3 | 88d |
 
 ### Databricks · 2
 
 | Role | Where | Posted |
 |---|---|---|
-| [Software Engineering Intern - 2027 Start - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) | London, UK | 80d |
-| [Software Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=6865687002) | Bellevue, WA · +1 | 70d |
+| [Software Engineering Intern - 2027 Start - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) | London, UK | 81d |
+| [Software Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=6865687002) | Bellevue, WA · +1 | 71d |
 
 ### Palantir · 8
 
 | Role | Where | Posted |
 |---|---|---|
-| [Software Engineer - Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply) | London, UK | 46d |
-| [Software Engineer - Internship - Query Engines](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963/apply) | London, UK | 62d |
-| [Software Engineer - Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply) | Denver, CO | 41d |
-| [Software Engineer - Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply) | New York City, NY | 46d |
+| [Software Engineer - Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply) | London, UK | 47d |
+| [Software Engineer - Internship - Query Engines](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963/apply) | London, UK | 63d |
+| [Software Engineer - Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply) | Denver, CO | 42d |
 | [Software Engineer - Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743/apply) | New York City, NY | 47d |
 | [Software Engineer - Internship - Data Connectors](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a/apply) | New York City, NY | 47d |
-| [Forward Deployed Software Engineer - Internship - Warp Speed](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb/apply) | New York City, NY | 59d |
-| [Software Engineer Intern - Query Engines](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13/apply) | NYC | 63d |
+| [Software Engineer - Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply) | New York City, NY | 47d |
+| [Forward Deployed Software Engineer - Internship - Warp Speed](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb/apply) | New York City, NY | 60d |
+| [Software Engineer Intern - Query Engines](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13/apply) | NYC | 64d |
 
 ## No listing this week
 
@@ -167,12 +166,12 @@ Company choice comes from the [A2SV impact report](https://a2sv.org/impact-repor
 
 | Source | Fetched | Rows read | Result |
 |---|---|---:|---|
-| [Simplify internships](https://github.com/SimplifyJobs/Summer2027-Internships) | yes | 5153 | ok |
-| [Simplify new grad](https://github.com/SimplifyJobs/New-Grad-Positions) | yes | 3041 | ok |
-| [speedyapply US internships](https://github.com/speedyapply/2027-SWE-College-Jobs) | yes | 685 | ok |
-| [speedyapply US new grad](https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/NEW_GRAD_USA.md) | yes | 836 | ok |
-| [speedyapply international internships](https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/INTERN_INTL.md) | yes | 551 | ok |
-| [speedyapply international new grad](https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/NEW_GRAD_INTL.md) | yes | 868 | ok |
+| [Simplify internships](https://github.com/SimplifyJobs/Summer2027-Internships) | yes | 5155 | ok |
+| [Simplify new grad](https://github.com/SimplifyJobs/New-Grad-Positions) | yes | 3025 | ok |
+| [speedyapply US internships](https://github.com/speedyapply/2027-SWE-College-Jobs) | yes | 664 | ok |
+| [speedyapply US new grad](https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/NEW_GRAD_USA.md) | yes | 833 | ok |
+| [speedyapply international internships](https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/INTERN_INTL.md) | yes | 541 | ok |
+| [speedyapply international new grad](https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/NEW_GRAD_INTL.md) | yes | 850 | ok |
 
 ### What a row must pass
 
@@ -189,11 +188,11 @@ Sponsorship is shown only when a source states it. This list does not guess, and
 | | Rows |
 |---|---:|
 | Kept | 77 |
-| Other company | 10679 |
+| Other company | 10612 |
 | Outside the countries | 42 |
-| Title filtered out | 194 |
-| Older than the age limit | 94 |
-| Not software | 27 |
+| Title filtered out | 196 |
+| Older than the age limit | 92 |
+| Not software | 28 |
 | Past internship season | 0 |
 | Duplicate link | 21 |
 
